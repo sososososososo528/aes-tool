@@ -19,7 +19,13 @@ AES Tool is a web application written in PHP that allows you to:
 4. To view the original text from the encrypted text, paste the Base64 text into the **Encrypted Text (Base64)** field and click **Decrypt**.  
 
 ---
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (196)" src="https://github.com/user-attachments/assets/33a5a8c9-b1f1-48c9-abfe-f0d5eb92f75f" />
 
-## Important Notes
+## Important Notes<img width="1366" height="768" alt="‏‏لقطة الشاشة (197)" src="https://github.com/user-attachments/assets/9b5fc997-536f-4e4e-9d88-7c71c189b5a6" />
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (198)" src="https://github.com/user-attachments/assets/799c5914-002f-40c0-b7c1-7d1da5162873" />
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (199)" src="https://github.com/user-attachments/assets/344126d0-398a-4081-8491-040781b25cb7" />
+<img width="1366" height="768" alt="‏‏لقطة الشاشة (201)" src="https://github.com/user-attachments/assets/e2eaf09f-e7ec-45f8-ae24-9190acd1ab6f" />
+
 
 - The encryption key used is:
+
